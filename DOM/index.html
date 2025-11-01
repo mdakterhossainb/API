@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+    </head>
+    <body>
+        <img src="https://rabbil.com/files/rabbilVai1.webp?v=1" class="myimage" width="255" height="255" />
+        <button onclick="changeattr()">image change</button>
+        <script>
+            function changeattr() {
+                const myimages = document.querySelector(".myimage");
+                myimages.width = "655";
+                myimages.height = "455";
+                myimages.src = "https://rabbil.com/files/whyus.svg";
+            }
+        </script>
+    </body>
+</html>
